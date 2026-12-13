@@ -1,24 +1,31 @@
+ 
+<div align="center">
 
-<h1 align="center">Hi, I'm Elsayed Mokdam 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=200&section=header&text=Elsayed%20Mokdam&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Front-End%20Developer%20%7C%20React.js%20%26%20Next.js&descAlignY=60&descSize=18" />
 
-<h3 align="center">
-  Junior Front-End Developer | React.js & Next.js
-</h3>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Junior+Front-End+Developer;React.js+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Applications;Always+Learning+%26+Improving" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  <a href="https://elsayed-mokdam-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/elsayed-mokdam/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<br/>
+
+<a href="https://elsayed-mokdam-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/elsayed-mokdam/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:">
+  <img src="https://img.shields.io/badge/Contact-Let's%20Talk-16A34A?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at Zagazig University and a Front-End Developer passionate about building modern, responsive, and user-friendly web applications.
+I'm a Computer Science student at **Zagazig University** and a Front-End Developer passionate about building modern, responsive, and user-friendly web applications.
 
 I enjoy turning ideas into real-world products, writing clean and maintainable code, and continuously improving my development skills.
 
@@ -32,49 +39,73 @@ I enjoy turning ideas into real-world products, writing clean and maintainable c
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 ### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
 
 ### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
 
 ### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
+
+</div>
 
 ---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/elsayedmokdam/social-app">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=elsayedmokdam&repo=social-app&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/elsayedmokdam/BN-new-life-pharmacy">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=elsayedmokdam&repo=BN-new-life-pharmacy&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/elsayedmokdam/saraha-web">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=elsayedmokdam&repo=saraha-web&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/elsayedmokdam/e-commerce">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=elsayedmokdam&repo=e-commerce&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+---
+
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=elsayedmokdam&theme=github-dark&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
+<div align="center">
+
+<img width="60%" src="https://streak-stats.demolab.com?user=elsayedmokdam&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://elsayed-mokdam-portfolio.vercel.app/">
-    Portfolio
-  </a>
-  •
-  <a href="https://www.linkedin.com/in/elsayed-mokdam/">
-    LinkedIn
-  </a>
-  •
-  <a href="https://github.com/elsayedmokdam">
-    GitHub
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+<a href="https://elsayed-mokdam-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/elsayed-mokdam/">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://github.com/elsayedmokdam">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**⭐ Thanks for visiting my profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:312E81,100:0F172A&height=100&section=footer" />
+
+</div>
