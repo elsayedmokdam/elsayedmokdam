@@ -39,7 +39,6 @@ I enjoy turning ideas into real-world products, writing clean and maintainable c
 | [Saraha Web](https://github.com/elsayedmokdam/saraha-web) | Anonymous messaging and chat platform | Next.js, TypeScript |
 | [E-Commerce](https://github.com/elsayedmokdam/e-commerce) | Online shopping application | React, Next.js |
 | [Saraha API](https://github.com/elsayedmokdam/saraha-app) | Backend for anonymous messaging | Node.js, Express |
-| [Task App](https://github.com/elsayedmokdam/task-app) | Task management and reminders | Next.js, TypeScript |
 
 ---
 
