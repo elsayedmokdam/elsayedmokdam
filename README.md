@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=200&section=header&text=Elsayed%20Mokdam&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Front-End%20Developer%20%7C%20React.js%20%26%20Next.js&descAlignY=60&descSize=18" />
+<img width="100%" src="[https://capsule-render.vercel.app/api](https://elsayed-mokdam-portfolio.vercel.app/_next/static/media/me.0wf6qciky27-_.png)?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=200&section=header&text=Elsayed%20Mokdam&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Front-End%20Developer%20%7C%20React.js%20%26%20Next.js&descAlignY=60&descSize=18" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Junior+Front-End+Developer;React.js+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Applications;Always+Learning+%26+Improving" alt="Typing SVG" />
@@ -15,7 +15,7 @@
 <a href="https://www.linkedin.com/in/elsayed-mokdam/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:">
+<a href="mailto:elsayedmokdam@gmail.com">
   <img src="https://img.shields.io/badge/Contact-Let's%20Talk-16A34A?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
